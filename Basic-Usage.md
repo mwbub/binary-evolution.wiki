@@ -67,10 +67,6 @@ ts = np.linspace(0, 1e+5, 1000) # Array of timesteps in years (integrate for 100
 k.integrate(ts, pot=pot)
 ```
 
-```
-galpyWarning: The behavior of Orbit member functions has changed in versions > 0.1 to return positions in kpc, velocities in km/s, energies and the Jacobi integral in (km/s)^2, the angular momentum o.L() and actions in km/s kpc, frequencies in 1/Gyr, and times and periods in Gyr if a distance and velocity scale was specified upon Orbit initialization with ro=...,vo=...; you can turn this off by specifying use_physical=False when calling the function (e.g., o=Orbit(...); o.R(use_physical=False)
-```
-
 We can then plot the outer orbit:
 
 ```python
