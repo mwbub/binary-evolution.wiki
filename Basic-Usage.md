@@ -84,7 +84,7 @@ plt.ylabel('y (pc)')
 plt.show()
 ```
 
-![](https://github.com/mwbub/binary-evolution/blob/tutorial/figures/xy.png)
+![](https://github.com/mwbub/binary-evolution/blob/master/figures/xy.png)
 
 We can also observe the Lidov-Kozai cycles by plotting the inner eccentricity and inclination:
 
@@ -103,9 +103,9 @@ plt.ylabel('i')
 plt.show()
 ```
 
-![](https://github.com/mwbub/binary-evolution/blob/tutorial/figures/et.png)
+![](https://github.com/mwbub/binary-evolution/blob/master/figures/et.png)
 
-![](https://github.com/mwbub/binary-evolution/blob/tutorial/figures/it.png)
+![](https://github.com/mwbub/binary-evolution/blob/master/figures/it.png)
 
 Note that we can retrieve any variables at arbitrary times -- the code will automatically attempt to interpolate any values that were not specified in the original timestep array. However, it may be faster to get values at times in the original timestep array.
 
