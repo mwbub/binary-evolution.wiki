@@ -1,3 +1,5 @@
+Basic usage of `KeplerRing`
+
 This file gives the basic usage of the `KeplerRing` class used to evolve Keplerian rings in arbitrary potentials. We will consider the example of a single point mass (black hole) at the origin.
 
 The examples will make use of the `binary_evolution` package, as well as `galpy`, `astropy`, `numpy`, and `matplotlib`. As `binary_evolution` is heavily reliant on `galpy`, knowledge of the latter is recommended.
