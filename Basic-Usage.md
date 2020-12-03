@@ -107,4 +107,4 @@ Note that we can retrieve any variables at arbitrary times -- the code will auto
 
 There are many other options available. For example, to integrate with relativistic precession of the inner orbit, simply set `relativity=True` when integrating. See the code documentation for the details. 
 
-More complicated potentials can be made using `galpy`, which is documented here: https://docs.galpy.org/en/v1.6.0/.
+More complicated potentials can be made using `galpy`, which is documented here: https://docs.galpy.org/en/latest/.
