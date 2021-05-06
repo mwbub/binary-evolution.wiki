@@ -30,7 +30,7 @@ pot2 = black_hole.potential()
 
 We now define a `KeplerRing` object. The class takes as parameters the initial eccentricity, inclination, ascending node, argument of pericentre, semi-major axis, and total mass of the inner binary (the Keplerian ring), as well as the initial cylindrical position and velocity for the outer orbit. The inner inclination is defined with respect to the Galactic plane, and NOT with respect to the outer orbital plane of the binary.
 
-To simplify the calculations, a tool `ecc_to_vel` is included which determines the appropriate $v_\phi$ at pericentre to obtain a specific outer eccentricity. I will use this below.
+To simplify the calculations, a tool `ecc_to_vel` is included which determines the appropriate <img src="https://render.githubusercontent.com/render/math?math=v_\phi"> at pericentre to obtain a specific outer eccentricity. I will use this below.
 
 ```python
 # Inner binary parameters
